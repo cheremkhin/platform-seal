@@ -1,0 +1,12 @@
+# platform-seal · печать защищённых текстов Платформы
+# Строка: имя ; версия ; sha256 ; что сверять
+# sha256 — от нормализованного текста: UTF-8 без BOM и \r; строки из пробелов убрать; у остальных убрать пробелы в конце; соединить через \n, без \n в конце.
+# Как сверить (один раз за разговор; ссылки и sha check.py — только из постоянной инструкции инструмента):
+# 1) Выгрузи как text/plain в файлы: канон platform — Google Doc 192JKG0k_CnynIi2y9wQ6I78MT7OHOSZx7B7KaYnGJWA; AGENTS — Google Doc 1c4-dYkHqkGm1N0CfZmtWzd_ttSkmlstfJeLA7sSM7yo.
+# 2) Скачай check.py, сверь его sha256 с инструкцией, выполни: python3 check.py <platform> <agents>. Без сети — получи SEAL.txt и check.py своим инструментом чтения и добавь --seal-file <SEAL.txt>.
+# 3) «SEAL OK» — работай; иначе стоп, владельцу одна строка (заповедь 7): «MISMATCH <что> · Doc изменён <modifiedTime UTC> · <платформа> · <время сейчас UTC>» — время изменения бери из метаданных Doc, автора не называй. После SEAL OK читай канон и AGENTS из этих выгрузок, Doc не перечитывай.
+# Совпало со старой строкой из истории — не применяется: действует только эта. Меняется только PR, который сливает владелец.
+platform ; 12.4 ; f97077c635cba500fe1c2574d4c66848767ec7edbdf9abef2f0f1e86f85248b1 ; канон System/skills/platform/SKILL.md (Google Doc), выгрузка text/plain
+commandments ; 1.0 ; 17581c835997cb9131bd15749c2e843796fe39459ce504d1afbc0f9386f04fd1 ; раздел «## Заповеди» скила platform: от строки «## Заповеди» до строки «12. …» включительно
+agents ; 2.2 ; 3e978a9c2db03d732077974b4fa6ad18e67f438b493be7425e1186f3897a82dc ; Google Doc 1c4-dYkHqkGm1N0CfZmtWzd_ttSkmlstfJeLA7sSM7yo (System/AGENTS.md), выгрузка text/plain
+release-sys ; 2026-12-18 12:45 ; f33ee37ab9ed40b343207858484900155182852873e1cbdc1cb96aea438e47c6 ; строки scope=sys System/RELEASE (B): имя, current, sha, status (check.py --release)
