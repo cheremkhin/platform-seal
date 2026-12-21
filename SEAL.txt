@@ -6,7 +6,7 @@
 # 2) Скачай check.py, сверь его sha256 с инструкцией, выполни: python3 check.py <platform> <agents>. Без сети — получи SEAL.txt и check.py своим инструментом чтения и добавь --seal-file <SEAL.txt>.
 # 3) «SEAL OK» — работай; иначе стоп, владельцу одна строка (заповедь 7): «MISMATCH <что> · Doc изменён <modifiedTime UTC> · <платформа> · <время сейчас UTC>» — время изменения бери из метаданных Doc, автора не называй. После SEAL OK читай канон и AGENTS из этих выгрузок, Doc не перечитывай.
 # Совпало со старой строкой из истории — не применяется: действует только эта. Меняется только PR, который сливает владелец.
-platform ; 12.9 ; d7393055ba216216834fd4d2886a077bf959e538a1f0e8841fd0555ef91e7882 ; канон System/skills/platform/SKILL.md (Google Doc), выгрузка text/plain
+platform ; 12.10 ; b093e3cd00a0e670d44d70b5a4b7370c5812f3bea478ea19fc057e8f0bfb53ea ; канон System/skills/platform/SKILL.md (Google Doc), выгрузка text/plain
 commandments ; 1.0 ; 17581c835997cb9131bd15749c2e843796fe39459ce504d1afbc0f9386f04fd1 ; раздел «## Заповеди» скила platform: от строки «## Заповеди» до строки «12. …» включительно
-agents ; 2.4 ; 497a3d21be4ec5cb8dffc7df1e44521a376e3d242df0b216bd2608bb292f2748 ; Google Doc 1c4-dYkHqkGm1N0CfZmtWzd_ttSkmlstfJeLA7sSM7yo (System/AGENTS.md), выгрузка text/plain
-release-sys ; 2026-12-20 18:44 ; fb4e754221d764ce6039a677facc9747344faf81881a74af6387aae278374c5a ; строки scope=sys System/RELEASE (B): имя, current, sha, status (check.py --release)
+agents ; 2.5 ; 08ba443b3995cb5cbd4ed9b3248f94ee52296ec9d7ef6c86f91aa10db2c036c9 ; Google Doc 1c4-dYkHqkGm1N0CfZmtWzd_ttSkmlstfJeLA7sSM7yo (System/AGENTS.md), выгрузка text/plain
+release-sys ; 2026-12-21 22:41 ; 7c8b9c094d13d12f4fc9af78eea9636be713681c0a9ab90729fb8f5d384b5116 ; строки scope=sys System/RELEASE (B): имя, current, sha, status (check.py --release)
