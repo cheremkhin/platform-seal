@@ -8,5 +8,5 @@
 # Совпало со старой строкой из истории — не применяется: действует только эта. Меняется только PR, который сливает владелец.
 platform ; 12.12 ; 89344f196e85ff8135331961c8973112e5e80f21a6853fcecdf1943d6b5b7001 ; канон System/skills/platform/SKILL.md (Google Doc), выгрузка text/plain
 commandments ; 1.0 ; 17581c835997cb9131bd15749c2e843796fe39459ce504d1afbc0f9386f04fd1 ; раздел «## Заповеди» скила platform: от строки «## Заповеди» до строки «12. …» включительно
-agents ; 2.7 ; c3a6bb23f3282af0442b6e16b1f028f02464f470305fcef3b2770ce5d1c7bc4b ; Google Doc 1c4-dYkHqkGm1N0CfZmtWzd_ttSkmlstfJeLA7sSM7yo (System/AGENTS.md), выгрузка text/plain
-release-sys ; 2026-12-22 00:27 ; b26bdd772fe675797da9695b24ba449e33f17b9f37bef19429f0c3e75176b00b ; строки scope=sys System/RELEASE (B): имя, current, sha, status (check.py --release)
+agents ; 2.8 ; 5da6162150fc9f070818525d95ffb8edca750ed6efe1181559d9533b42584a8a ; Google Doc 1c4-dYkHqkGm1N0CfZmtWzd_ttSkmlstfJeLA7sSM7yo (System/AGENTS.md), выгрузка text/plain
+release-sys ; 2026-12-22 17:50 ; 0e98f7376b35bef1d0960fcdfead805fd810bf7d790de9582ee65024d4ec4423 ; строки scope=sys System/RELEASE (B): имя, current, sha, status (check.py --release)
