@@ -9,4 +9,4 @@
 platform ; 12.12 ; 89344f196e85ff8135331961c8973112e5e80f21a6853fcecdf1943d6b5b7001 ; канон System/skills/platform/SKILL.md (Google Doc), выгрузка text/plain
 commandments ; 1.0 ; 17581c835997cb9131bd15749c2e843796fe39459ce504d1afbc0f9386f04fd1 ; раздел «## Заповеди» скила platform: от строки «## Заповеди» до строки «12. …» включительно
 agents ; 2.6 ; dd8325bde80eaaa5b4848afb9f13918fc52ed2cb54f82c569c555698963f581a ; Google Doc 1c4-dYkHqkGm1N0CfZmtWzd_ttSkmlstfJeLA7sSM7yo (System/AGENTS.md), выгрузка text/plain
-release-sys ; 2026-12-21 23:47 ; 9a606b97cbb237021c4b1935200c90c5cd75d373f9e275f77039173e757534de ; строки scope=sys System/RELEASE (B): имя, current, sha, status (check.py --release)
+release-sys ; 2026-12-22 00:15 ; ab1ab31df73ea4167d902835d93b36a74a8d68b5ee1370f1b11c2a31a029f18f ; строки scope=sys System/RELEASE (B): имя, current, sha, status (check.py --release)
